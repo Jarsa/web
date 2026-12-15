@@ -26,3 +26,7 @@ To insert a Plotly chart in a view proceed as follows:
         <div>
             <field name="plotly_chart" widget="plotly_chart" nolabel="1"/>
         </div>
+
+**Security:** the widget executes the script contained in the field
+value, so use it only on computed/readonly fields generated on the
+server, never on fields users can edit (XSS risk).
