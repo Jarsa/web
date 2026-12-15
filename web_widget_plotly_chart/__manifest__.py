@@ -5,7 +5,7 @@
     "maintainers": ["robyf70"],
     "website": "https://github.com/OCA/web",
     "category": "Web",
-    "version": "18.0.1.0.0",
+    "version": "20.0.1.0.0",
     "depends": ["web"],
     "data": [],
     "external_dependencies": {
@@ -15,6 +15,9 @@
         "web.assets_backend": [
             "web_widget_plotly_chart/static/src/js/widget_plotly.esm.js",
             "web_widget_plotly_chart/static/src/js/widget_plotly.xml",
+        ],
+        "web.assets_unit_tests": [
+            "web_widget_plotly_chart/static/tests/**/*",
         ],
     },
     "license": "LGPL-3",
